@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Come-Come</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: #2c3e50;
+            color: white;
+            font-family: sans-serif;
+            flex-direction: column;
+        }
+
+        canvas {
+            border: 5px solid #ecf0f1;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            background: #000;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        #container {
+            background-color: aliceblue;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #123247;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #7aa7c5;
+        }
+
+        #game {
+            display: none;
+        }
+
+        #menu {
+            background: rgba(35, 56, 76, 0.585);
+            border-radius: 18px;
+            padding: 40px 32px 32px 32px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 320px;
+            margin-top: 40px;
+        }
+        #menu h1 {
+            color: #27ae60;
+            font-size: 2.1rem;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+        #menu button {
+            width: 220px;
+            margin: 10px 0;
+            padding: 14px 0;
+            border-radius: 8px;
+            border: none;
+            background-color:#0f12385e ;
+            color: #fff;
+        }
+        #menu button:hover {
+            background-color:#27ae60 ;
+            color: #222;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="menu">
+            <h1>Escolha o Modo de Jogo</h1>
+            <button id="normalBtn">Modo Normal</button>
+            <button id="timeBtn">Modo com Tempo</button>
+            <button id="faseBtn">Modo com Fases</button>
+            <button id="impossivelBtn">Modo Impossível</button>
+        </div>
+    </div>
+
+    <div id="game">
+        <h1>Pontuação: <span id="Pontuação">0</span></h1>
+        <p>Recorde: <span id="Recorde">0</span></p>
+        <p id="timer" style="display: none;">Tempo: <span id="timeRestante">60</span>s</p>
+        <canvas id="come-come" width="400" height="400"></canvas>
+    </div>
+
+    <script src="jogo.js"></script>
+</body>
+
+</html>
